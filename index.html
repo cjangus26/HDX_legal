@@ -6,224 +6,285 @@
   <title>HDX Inspect — Privacy Policy</title>
   <meta name="robots" content="index, follow">
   <meta name="description" content="Privacy policy for the HDX Inspect machinery inspection app.">
-  <style>
-    :root {
-      --bg: #ffffff;
-      --fg: #1a1d21;
-      --muted: #5c636b;
-      --accent: #1257b0;
-      --rule: #e6e8eb;
-      --card: #f6f7f9;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #14171a;
-        --fg: #e7eaed;
-        --muted: #a2a9b0;
-        --accent: #6ea8fe;
-        --rule: #2a2f35;
-        --card: #1c2126;
-      }
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 22px 80px;
-    }
-    header { border-bottom: 1px solid var(--rule); padding-bottom: 20px; margin-bottom: 28px; }
-    h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
-    .updated { color: var(--muted); font-size: 0.95rem; margin: 0; }
-    h2 {
-      font-size: 1.25rem;
-      margin: 38px 0 12px;
-      padding-top: 6px;
-      letter-spacing: -0.01em;
-    }
-    p { margin: 0 0 16px; }
-    ul, ol { margin: 0 0 16px; padding-left: 1.35em; }
-    li { margin: 0 0 9px; }
-    a { color: var(--accent); }
-    strong { font-weight: 650; }
-    .lead {
-      background: var(--card);
-      border: 1px solid var(--rule);
-      border-radius: 12px;
-      padding: 18px 20px 4px;
-      margin-bottom: 8px;
-    }
-    footer {
-      margin-top: 48px;
-      padding-top: 20px;
-      border-top: 1px solid var(--rule);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    code {
-      background: var(--card);
-      border: 1px solid var(--rule);
-      border-radius: 5px;
-      padding: 0.05em 0.35em;
-      font-size: 0.9em;
-    }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="site-nav" aria-label="HDX Inspect pages">
+    <ul>
+      <li><a href="./" aria-current="page">Privacy policy</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="delete.html">Delete account &amp; data</a></li>
+      <li><a href="manual/">User manual</a></li>
+    </ul>
+  </nav>
+  <main id="content">
     <header>
       <h1>HDX Inspect — Privacy Policy</h1>
-      <p class="updated">Last updated: 25 October 2026</p>
+      <p class="updated">Last updated: 28 December 2026</p>
     </header>
 
-    <h2>Who we are</h2>
+    <h2 id="who">Who we are</h2>
     <p>HDX Inspect (“the app”) is published by <strong>Cameron Angus</strong>, an
       individual developer (sole trader). In this policy, “we”, “us” and “our”
       refer to Cameron Angus.</p>
     <p>Contact for any privacy question:
       <strong><a href="mailto:cameronjohnangus@hotmail.co.uk">cameronjohnangus@hotmail.co.uk</a></strong>.</p>
-    <p>HDX Inspect is a machinery inspection, sign-off, scheduling and reporting
-      tool for professional use by inspection organisations and their staff.</p>
+    <p>HDX Inspect is a machinery inspection, sign-off, scheduling, reporting
+      and invoicing tool for professional use by inspection organisations and
+      their staff. It runs on iPhone and iPad, Android and Windows.</p>
 
-    <h2>The short version</h2>
+    <h2 id="short">The short version</h2>
     <div class="lead">
       <ul>
-        <li><strong>We operate no servers and collect no data.</strong> The app
-          has no backend run by us. We receive no analytics, no crash reports,
-          no telemetry, no personal data, and no usage data from the app.</li>
-        <li><strong>Your data stays under your organisation's control.</strong>
-          Everything the app records is stored (1) on the device, in a local
-          database encrypted at rest, and (2) if your organisation enables sync,
-          in your organisation's <strong>own Google Drive</strong> storage — an
-          account we have no access to.</li>
-        <li><strong>No tracking, no advertising, no third-party analytics.</strong>
-          The app contains no advertising or analytics SDKs and does not track
-          you across apps or websites.</li>
+        <li><strong>We receive nothing.</strong> The app has no server run by
+          us. We get no analytics, no crash reports, no telemetry and none of
+          the data you enter.</li>
+        <li><strong>The app does send data off the device — to your
+          organisation's own Google Drive.</strong> If your organisation
+          connects Google Drive, the app stores its records there so that your
+          organisation's devices stay in step. That storage belongs to your
+          organisation. We have no access to it.</li>
+        <li><strong>On the device, the database is encrypted; attached files
+          are separate.</strong> Records are kept in an encrypted database.
+          Photos, signature images and PDF documents are kept as ordinary files
+          in the app's storage on the device, outside that database.</li>
+        <li><strong>No tracking, no advertising, no analytics.</strong></li>
       </ul>
     </div>
 
-    <h2>Data the app stores on your behalf</h2>
-    <p>The app records the data your organisation enters while performing
-      machinery inspections:</p>
+    <h2 id="data">Data the app stores for your organisation</h2>
+    <p>The app records what your organisation enters while it plans, performs,
+      documents and invoices machinery inspections:</p>
     <ul>
-      <li><strong>User accounts</strong> — name, username, role (administrator
-        or inspector), and a password hash (passwords are hashed with Argon2id;
-        the app never stores your password in plain text).</li>
-      <li><strong>Inspection records</strong> — customers, machines, checklists,
-        inspection results, defects, notes, bookings and schedules.</li>
-      <li><strong>Photos</strong> — pictures you attach to inspection records,
-        taken with the camera or chosen from your photo library. The app only
-        accesses the camera or photo library when you choose to add a photo.</li>
-      <li><strong>Signatures</strong> — sign-off signatures drawn on the device
-        by the inspector and the customer representative.</li>
-      <li><strong>Certificates and reports</strong> — PDF documents the app
-        generates from inspection records.</li>
-      <li><strong>Activity log</strong> — a record of significant actions in the
-        app (for example who finalised or voided a certificate), kept for
-        accountability within your organisation.</li>
+      <li><strong>App accounts</strong> — name, username, role (administrator
+        or inspector), an optional e-mail address, the permissions an
+        administrator has granted, and a password hash. Passwords are hashed
+        with Argon2id; the app never stores an account password in readable
+        form in its records.</li>
+      <li><strong>Customers and contacts</strong> — company or personal name,
+        contact person, address, telephone number, e-mail addresses, customer
+        number, VAT identification number, preferred language and notes.</li>
+      <li><strong>Machines, bookings and inspections</strong> — machine
+        details, appointments and the inspector assigned to them, checklists,
+        results, readings, defects, notes, and working and travel time.</li>
+      <li><strong>Photos</strong> — pictures attached to an inspection, taken
+        with the camera or chosen from the photo library, and any markings
+        drawn on them.</li>
+      <li><strong>Signatures</strong> — signatures drawn on the device by the
+        inspector, the customer's representative (with the name they type), the
+        recipient of a delivery note and the issuing company's signatory.</li>
+      <li><strong>Certificates and reports</strong> — PDF files the app
+        generates from inspections.</li>
+      <li><strong>Business documents</strong> — quotes, delivery notes, invoices
+        and cancellation invoices, as records and as PDF files: the customer's
+        billing details, items, amounts, VAT treatment, payment terms, and
+        whether and how a document was paid.</li>
+      <li><strong>Your organisation's own details</strong> — company name,
+        address, contact details, VAT number, company register details, logo,
+        and bank details (bank name, IBAN, BIC) for printing on invoices.</li>
+      <li><strong>Payment QR code</strong> — an invoice can carry a QR code for
+        a bank transfer. It contains the payee name, IBAN, BIC, amount and
+        invoice reference. The app creates it on the device; nothing is sent to
+        a bank or a payment service.</li>
+      <li><strong>Activity log</strong> — which account did what and when (for
+        example who finalised or voided a certificate), kept for accountability
+        within your organisation. Entries can contain names, such as the name a
+        customer typed when signing.</li>
+      <li><strong>Devices and change history</strong> — a list of the devices
+        that use your organisation's data (a random identifier created by the
+        app, a general device description such as “iPhone” or “Windows PC”, and
+        dates), and, for each record, which account and device last changed
+        it.</li>
     </ul>
-    <p>This data is processed for one purpose: performing and documenting
-      machinery inspections for your organisation. It is not used for profiling,
-      marketing, or any secondary purpose, and it is never sold or shared by
-      us — we never possess it.</p>
+    <p>VAT numbers are checked for their format only. They are never looked up
+      with a tax authority or any other online service.</p>
+    <p>This data is used for one purpose: planning, performing, documenting and
+      invoicing inspections for your organisation. We do not use it for
+      anything, because we never have it.</p>
 
-    <h2>Where the data lives</h2>
-    <ol>
-      <li><strong>On the device.</strong> Data is stored in a local database
-        encrypted at rest (SQLCipher/AES). The encryption key is held in the
-        operating system's secure storage (iOS Keychain). Deleting the app
-        deletes this local data; the app also provides an administrator-gated
-        “wipe this device” function.</li>
-      <li><strong>Sign-in convenience on the device (optional).</strong> If you
-        turn on “remember me”, the app keeps a sign-in credential for your app
-        account in the operating system's secure storage on that device only,
-        protected either by the device's biometric unlock (Face ID, Touch ID or
-        fingerprint) or by a device PIN you choose. The biometric check is
-        performed entirely by the operating system: the app never receives,
-        stores or transmits any biometric data (no face or fingerprint
-        templates) — it only learns whether the system prompt succeeded. A
-        device PIN is stored only as a salted hash on the device. Turning the
-        option off, signing out, or wiping the device removes the stored
-        credential.</li>
-      <li><strong>In your organisation's Google Drive (optional, “connected
-        mode”).</strong> If your organisation connects a Google account, the app
-        synchronises the dataset, photos, signatures and certificate PDFs to a
-        folder structure in that Google Drive. The app requests only the narrow
-        <code>drive.file</code> permission (access to files and folders the app
-        itself created — not your whole Drive). Google's processing of data
-        stored in Google Drive is governed by Google's own terms and privacy
-        policy. Who can reach that Drive folder is controlled by your
-        organisation's Google account and sharing settings — this is the real
-        data-access boundary.</li>
-    </ol>
-    <p>We — the app publisher — cannot see, access, or recover any of this data.</p>
+    <h2 id="where">Where the data is kept</h2>
 
-    <h2>Data shared with third parties</h2>
+    <h3>1. On the device</h3>
     <ul>
-      <li><strong>Google (only in connected mode):</strong> signing in with
-        Google and storing your organisation's data in its own Google Drive, as
-        described above. See
-        <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google's Privacy Policy</a>.</li>
-      <li><strong>No one else.</strong> There are no other third-party services,
-        SDKs, analytics providers, or advertisers.</li>
-    </ul>
-
-    <h2>Permissions the app requests</h2>
-    <ul>
-      <li><strong>Camera</strong> — only to take photos you attach to inspection
-        records.</li>
-      <li><strong>Photo library</strong> — only to pick existing photos you
-        attach to inspection records.</li>
-      <li><strong>Face ID / Touch ID (biometric unlock)</strong> — only if you
-        turn on biometric “remember me”, to let the operating system confirm it
-        is you before the app uses the sign-in credential it stored on the
-        device (see “Where the data lives”). No biometric data reaches the
-        app.</li>
-    </ul>
-    <p>All of these are optional; the app functions without them if you never
-      attach photos and sign in with your password instead.</p>
-
-    <h2>Retention and deletion</h2>
-    <ul>
-      <li>Data retention is controlled by your organisation's administrator. The
-        app includes an administrator-configurable retention period after which
-        old records are purged, and administrators can deactivate or delete user
-        accounts. A signed-in user can also delete their own account from within
-        the app (Settings → Delete my account).</li>
-      <li>To have your personal data corrected or deleted, contact <strong>your
-        organisation's administrator</strong> — under data-protection law (e.g.
-        the GDPR), your organisation is the data controller for inspection data;
-        we are not a processor of it because we never receive it.</li>
-      <li>Deleting the app removes the local database. Data your organisation
-        synced to its own Google Drive is under the organisation's control and
-        can be deleted there.</li>
+      <li><strong>Encrypted database.</strong> Records are stored in a local
+        database that is encrypted (SQLCipher). Its key is created on the
+        device and kept in the operating system's protected credential storage
+        (the Keychain on iPhone and iPad, Keystore-protected storage on
+        Android, the Windows credential store of your Windows user
+        account).</li>
+      <li><strong>Separate files.</strong> Photos, signature images, PDF
+        certificates and documents, logos and exported lists are stored as
+        ordinary files in the app's storage area. They are <em>not</em> inside
+        the encrypted database and the app does not encrypt them itself. On
+        iPhone, iPad and Android they are in the app's private storage,
+        protected by the device's own lock and encryption. On Windows they are
+        in a folder named <code>hdx_inspect</code> in your Documents folder; if
+        your Documents folder is backed up or synchronised by another service,
+        that service receives them as well.</li>
     </ul>
 
-    <h2>Children</h2>
+    <h3>2. Saved sign-in on the device (optional)</h3>
+    <p>If you turn on “remember me”, the app keeps the username and password of
+      your app account in the operating system's protected credential storage
+      on that device only, so that you can sign in without typing them:</p>
+    <ul>
+      <li><strong>With Face ID, Touch ID, fingerprint or Windows Hello:</strong>
+        the operating system asks you to confirm it is you, and the app uses
+        the saved sign-in only if that succeeds. The app never receives, stores
+        or sends any biometric data — it only learns whether the system prompt
+        succeeded.</li>
+      <li><strong>With a device PIN you choose:</strong> the saved sign-in is
+        encrypted with a key derived from your PIN. The PIN itself is not
+        stored.</li>
+    </ul>
+    <p>Turning the option off in Settings removes the saved sign-in, and so does
+      deleting the account. Signing out does not remove it — signing in again
+      without typing is what it is for.</p>
+
+    <h3>3. In your organisation's Google Drive (optional)</h3>
+    <p>If your organisation connects a Google account, the app keeps a copy of
+      its records in a folder in that Google Drive and keeps the devices in
+      step through it. The app asks Google only for permission to use the files
+      and folders it created itself (<code>drive.file</code>) — not the rest of
+      the Drive.</p>
+    <p>What is stored there:</p>
+    <ul>
+      <li>the organisation's whole dataset — everything listed above, including
+        the account list with its password hashes, the activity log and the
+        device list;</li>
+      <li>the attached files — photos, signature images, PDF certificates and
+        business documents, logos;</li>
+      <li>an additional copy of each finalised certificate and business
+        document under a readable file name, which includes customer and
+        machine names and document numbers;</li>
+      <li>a limited number of earlier versions of the dataset, which the app
+        keeps for recovery and removes as newer ones are added.</li>
+    </ul>
+    <p>The connection to Google is encrypted (HTTPS), and Google protects what
+      it stores. The app does not add encryption of its own to what it puts in
+      Google Drive. <strong>Anyone who can open that Drive folder can read its
+      contents, whatever their role in the app.</strong> Who can open it is
+      decided by your organisation through its Google account and sharing
+      settings.</p>
+    <p>The app shows the name and e-mail address of the connected Google
+      account in its Settings. It does not add them to your organisation's
+      records.</p>
+
+    <p>We — the app's publisher — cannot see, open, change, recover or delete
+      any of this data, on a device or in Google Drive.</p>
+
+    <h2 id="third-parties">Other parties involved</h2>
+    <ul>
+      <li><strong>Google</strong> (only if Google Drive is connected): signing
+        in to the Google account and storing the data described above. On
+        iPhone, iPad and Android this uses Google's sign-in component inside
+        the app; on Windows the sign-in happens in your web browser. Google
+        handles this data under its own terms and
+        <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>.</li>
+      <li><strong>Apps and printers you choose.</strong> When you share or print
+        a certificate, a document or an exported list, it goes to the app,
+        person or printer you select.</li>
+      <li><strong>This website.</strong> The app's links to this policy and to
+        the user manual open these pages in your web browser. The pages are
+        hosted on GitHub Pages and contain no tracking, advertising or
+        analytics of ours. GitHub, as the host, processes technical data such
+        as your IP address in order to deliver them; see the
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</li>
+      <li><strong>No one else.</strong> The app contains no advertising,
+        analytics or crash-reporting components.</li>
+    </ul>
+
+    <h2 id="permissions">Permissions the app asks for</h2>
+    <ul>
+      <li><strong>Camera</strong> — to take photos you attach to an
+        inspection.</li>
+      <li><strong>Photo library / files</strong> — to pick existing pictures
+        you attach to an inspection or use as a logo.</li>
+      <li><strong>Face ID, Touch ID, fingerprint or Windows Hello</strong> —
+        only if you turn on “remember me” with biometrics, as described
+        above.</li>
+    </ul>
+    <p>All of these are optional. The app works without them if you never attach
+      photos and sign in with your password.</p>
+
+    <h2 id="retention">Keeping and deleting data</h2>
+    <p>Your organisation decides how long its records are kept and is
+      responsible for any legal duty to keep them. The app does not delete
+      anything on a schedule of its own. Step-by-step instructions are on the
+      <a href="delete.html">Delete account &amp; data</a> page.</p>
+    <ul>
+      <li><strong>Deleting an app account.</strong> A signed-in user can delete
+        their own account in the app, and an administrator can delete another
+        user's account. The username, name, e-mail address and password hash
+        are removed from the account and it can no longer sign in. The deletion
+        reaches the organisation's other devices when they next synchronise; if
+        the device cannot reach Google Drive at that moment, the app says so
+        and keeps trying.</li>
+      <li><strong>What an account deletion does not remove.</strong> The
+        inspections, certificates, signatures, documents and activity-log
+        entries that the person created stay with the organisation, including
+        their name where it is printed on existing certificates and documents.
+        Earlier versions of the dataset in Google Drive, and devices that have
+        not synchronised yet, can still contain the old account details until
+        they are replaced or removed.</li>
+      <li><strong>The last administrator.</strong> An organisation's only
+        administrator cannot delete their account while other users exist; they
+        hand over administration first. Someone who is the organisation's only
+        user can close their account in the app.</li>
+      <li><strong>Clearing out old inspections.</strong> An administrator can
+        start a clean-up that removes finalised inspections older than a period
+        they choose from the app and deletes their photos and PDFs from the
+        devices. It runs only when an administrator starts it. The record
+        remains in the organisation's dataset, marked as removed, and files
+        already in Google Drive are not deleted by it.</li>
+      <li><strong>Files in Google Drive.</strong> The app does not delete
+        photos, PDFs or the readable copies of certificates and documents from
+        Google Drive. Your organisation deletes them there, and can delete the
+        whole folder.</li>
+      <li><strong>Erasing a device.</strong> “Wipe this device” in the app
+        removes the encrypted database, its key and the connection to Google
+        from that device. It does not remove the separate photo, signature and
+        PDF files or a saved sign-in; turn “remember me” off first, and remove
+        the app to clear its storage. On Windows, the
+        <code>hdx_inspect</code> folder in Documents, and data left by an
+        installation that did not come from the Microsoft Store, are not
+        removed with the app and can be deleted by hand.</li>
+      <li><strong>Who to ask.</strong> To have your personal data corrected or
+        deleted, contact <strong>your organisation's administrator</strong>.
+        Your organisation decides what happens to its records; we cannot carry
+        out a deletion for you, because we have no access to any device or to
+        any organisation's Google Drive.</li>
+    </ul>
+
+    <h2 id="correspondence">If you write to us</h2>
+    <p>If you send us an e-mail, we receive your e-mail address and whatever you
+      write, and we use it to answer you. The mailbox is provided by Microsoft
+      (Outlook.com). Please do not send passwords, customer records or
+      inspection data. You can ask us to delete your message.</p>
+
+    <h2 id="children">Children</h2>
     <p>HDX Inspect is a professional business tool and is not directed at
       children.</p>
 
-    <h2>Changes to this policy</h2>
+    <h2 id="changes">Changes to this policy</h2>
     <p>If we change this policy we will update this page and the “last updated”
-      date. Material changes will be noted in the app's release notes.</p>
+      date.</p>
 
-    <h2>Contact</h2>
+    <h2 id="contact">Contact</h2>
     <p>Questions about this policy:
-      <strong><a href="mailto:cameronjohnangus@hotmail.co.uk">cameronjohnangus@hotmail.co.uk</a></strong>.</p>
-    <p>If you are in the UK or EU you also have the right to lodge a complaint
-      with your data-protection supervisory authority. Because the app's
-      publisher holds no user data, most requests (access, correction, deletion)
-      are best directed to your own organisation's administrator — the
-      controller of the inspection data — or to the email above.</p>
+      <strong><a href="mailto:cameronjohnangus@hotmail.co.uk">cameronjohnangus@hotmail.co.uk</a></strong>.
+      For help with the app, see <a href="support.html">Support</a>.</p>
+    <p>If you are in the UK or the EU you also have the right to lodge a
+      complaint with your data-protection supervisory authority. Because we
+      hold none of the data the app records, requests about that data (access,
+      correction, deletion) need to go to your own organisation's
+      administrator.</p>
 
     <footer>
       HDX Inspect — Privacy Policy · Published by Cameron Angus (sole trader).
+      · <a href="support.html">Support</a>
+      · <a href="delete.html">Delete account &amp; data</a>
       · <a href="manual/">User manual</a>
     </footer>
   </main>
